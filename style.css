@@ -1,0 +1,302 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+a {
+    text-decoration: none;
+    color: white;
+    /* transition-duration: 0.1s; */
+}
+/* a:hover{
+    font-size: 20px;
+} */
+ :root{
+    --maincolor:#2A9D8F;
+    --subcolor:#264653;
+    --btncolor:#52B788;
+    --titlefontsize:32px;
+    --normalsize:26px;
+
+ }
+ .page{
+    width: 100%;
+    height: 100%;
+ }
+/* ================================================================================
+====================================================================================*/
+.mainpage{
+    background-image: url(hero.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.layer{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    border: 1px solid var(--subcolor);
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+.layer:hover header{
+background: transparent;
+background-color: rgba(0, 0, 0, 0.1);
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(20px);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    z-index: 99999999999999999;
+    width: 80%;
+    height: 60px;
+    top:20px;
+    left: 50%;
+    transform: translateX(-50%);    
+    border-radius: 40px;
+    background-color: var(--subcolor);
+    padding: 0 30px;
+    line-height: 60px;
+}
+nav{
+    display: flex;
+    font-size:20px;
+    width: 40%;
+    height: 100%;
+    justify-content: space-between;
+    align-items: center;
+    line-height: 22px;
+}
+nav hr{
+    height: 3px;
+    background-color: white;
+    width: 0%;
+    transition-duration: 0.5s;
+}
+nav a:hover hr{
+    width: 100%;
+}
+.main{
+    width: 70%;
+    height: 50%;
+    text-align: center;
+    padding: 30px 0;
+}
+.main h2{
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+.main p{
+    margin: auto;
+    width: 70%;
+    font-size: var(--normalsize);
+}
+.main button{
+    margin-top: 30px;
+    width: 300px;
+    height: 60px;
+    font-size: var(--normalsize);
+    color: inherit;
+    background-color: var(--btncolor);
+    border-radius: 30px;
+    transition-duration: 0.3s;
+}
+.main button:hover{
+    background-color: var(--maincolor);
+    transform: scale(1.05);
+}
+/* ======================================== */
+.subtitle {
+    font-size: var(--titlefontsize);
+    color: var(--maincolor);
+    margin-top: 90px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+.subtitle hr{
+    width: 150px;
+    height: 5px;
+    background-color: var(--maincolor);
+    margin: 5px auto;
+}
+.desParts{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 70%;
+    height: 350px;
+    margin: auto;
+    margin-bottom: 50px;
+}
+.Dpart{
+    width: 30%;
+    height: 100%;
+     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    text-align: center;
+    border-radius: 20px;
+}
+.Dpart img {
+    width: 100%;
+    height: 60%;
+    margin-bottom: 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.Dpart h4{
+    font-size: var(--normalsize);
+    color: var(--subcolor);
+}
+.Dpart p{
+    font-size: 18px;
+    color: var(--subcolor);
+    padding: 10px 20px;
+}
+.otherpages{
+    background-color:#E9F5F2 ;
+    height: 940px;
+    width: 100%;
+    border: 1px #E9F5F2 solid;
+}
+/* ================================================ */
+.ADVContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: auto;
+    width: 1100px;
+    height: 300px;
+}
+.ADVItem{
+    width: 240px;
+    height: 200px;
+    position: relative;
+}
+.ADVItem:hover{
+    transform: rotate(2deg) scale(1.07);
+    transition-duration: 0.3s;
+}
+.ADVItem img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+.ADVItem h6{
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    height: 30px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+.TSContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: auto;
+    width:800px ;
+    height: 150px;
+}
+.TSItem{
+    width: 250px;
+    height: 100%;
+    background-color: white;
+    padding: 20px;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    transition-duration: 0.5s;
+}
+.TSItem:hover{
+    transform: translateY(-10px);
+}
+.TSItem h6{
+   color: var(--maincolor);
+   margin-top: 10px;
+   font-size: 18px;
+}
+footer{
+    width: 100%;
+    height: 60px;
+    margin-top: 60px;
+    background-color: var(--subcolor);
+    text-align: center;
+    font-size: var(--normalsize);
+    line-height: 60px;
+    color: white;
+}
+/* ========================================================================================== */
+/* ============================= media query ================================================ */
+/* ========================================================================================== */
+@media only screen and (max-width: 900px) {
+    header{
+        display: none;
+    }
+    .main h2{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+.main p{
+    margin: auto;
+    width: 70%;
+    font-size: 18px;
+}
+.main button{
+    margin-top: 20px;
+    width: 150px;
+    height: 30px;
+    font-size: 15px;
+    border-radius: 15px;
+}
+.desParts{
+    height: 1200px;
+    margin: auto;
+    justify-content: center;
+}
+.Dpart{
+    width: 80%;
+    height: 350px;
+}
+.ADVContainer{
+    margin: auto;
+    width: 200px;
+    height: 900px;
+    justify-content: center;
+}
+.otherpages{
+    height: 1900px;
+}
+.TSContainer{
+    justify-content: center;
+    width:250px ;
+    height: 500px;
+}
+.TSItem{
+    width: 250px;
+    height: 150px;
+}
+footer{
+    font-size: 10px;
+}
+}
+
+/* ========================================================================================= */
+@media only screen and (min-width: 900px) and (max-width:1200px) {
+    header{
+        display: none;
+    }
+    .ADVContainer{
+    margin: auto;
+    width: 500px;
+    height: 500px;
+}
+.otherpages{
+    height: 1100px;
+}
+}
